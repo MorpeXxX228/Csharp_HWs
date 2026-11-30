@@ -1,0 +1,17 @@
+C:\Git\Csharp_HWs\hw10\Task2_3\bin\Debug\net10.0\Task2_3.exe
+C:\Git\Csharp_HWs\hw10\Task2_3\bin\Debug\net10.0\Task2_3.deps.json
+C:\Git\Csharp_HWs\hw10\Task2_3\bin\Debug\net10.0\Task2_3.runtimeconfig.json
+C:\Git\Csharp_HWs\hw10\Task2_3\bin\Debug\net10.0\Task2_3.runtimeconfig.dev.json
+C:\Git\Csharp_HWs\hw10\Task2_3\bin\Debug\net10.0\Task2_3.dll
+C:\Git\Csharp_HWs\hw10\Task2_3\bin\Debug\net10.0\Task2_3.pdb
+C:\Git\Csharp_HWs\hw10\Task2_3\obj\Debug\net10.0\Task2_3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Git\Csharp_HWs\hw10\Task2_3\obj\Debug\net10.0\Task2_3.AssemblyInfoInputs.cache
+C:\Git\Csharp_HWs\hw10\Task2_3\obj\Debug\net10.0\Task2_3.AssemblyInfo.cs
+C:\Git\Csharp_HWs\hw10\Task2_3\obj\Debug\net10.0\Task2_3.csproj.CoreCompileInputs.cache
+C:\Git\Csharp_HWs\hw10\Task2_3\obj\Debug\net10.0\Task2_3.sourcelink.json
+C:\Git\Csharp_HWs\hw10\Task2_3\obj\Debug\net10.0\Task2_3.dll
+C:\Git\Csharp_HWs\hw10\Task2_3\obj\Debug\net10.0\refint\Task2_3.dll
+C:\Git\Csharp_HWs\hw10\Task2_3\obj\Debug\net10.0\Task2_3.pdb
+C:\Git\Csharp_HWs\hw10\Task2_3\obj\Debug\net10.0\Task2_3.genruntimeconfig.cache
+C:\Git\Csharp_HWs\hw10\Task2_3\obj\Debug\net10.0\ref\Task2_3.dll
+C:\Git\Csharp_HWs\hw10\Task2_3\obj\Debug\net10.0\Task2_3.csproj.Up2Date

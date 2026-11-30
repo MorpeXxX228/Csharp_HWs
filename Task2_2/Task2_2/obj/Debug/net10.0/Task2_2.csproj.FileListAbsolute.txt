@@ -1,0 +1,17 @@
+C:\Git\Csharp_HWs\hw10\Task2_2\Task2_2\bin\Debug\net10.0\Task2_2.exe
+C:\Git\Csharp_HWs\hw10\Task2_2\Task2_2\bin\Debug\net10.0\Task2_2.deps.json
+C:\Git\Csharp_HWs\hw10\Task2_2\Task2_2\bin\Debug\net10.0\Task2_2.runtimeconfig.json
+C:\Git\Csharp_HWs\hw10\Task2_2\Task2_2\bin\Debug\net10.0\Task2_2.runtimeconfig.dev.json
+C:\Git\Csharp_HWs\hw10\Task2_2\Task2_2\bin\Debug\net10.0\Task2_2.dll
+C:\Git\Csharp_HWs\hw10\Task2_2\Task2_2\bin\Debug\net10.0\Task2_2.pdb
+C:\Git\Csharp_HWs\hw10\Task2_2\Task2_2\obj\Debug\net10.0\Task2_2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Git\Csharp_HWs\hw10\Task2_2\Task2_2\obj\Debug\net10.0\Task2_2.AssemblyInfoInputs.cache
+C:\Git\Csharp_HWs\hw10\Task2_2\Task2_2\obj\Debug\net10.0\Task2_2.AssemblyInfo.cs
+C:\Git\Csharp_HWs\hw10\Task2_2\Task2_2\obj\Debug\net10.0\Task2_2.csproj.CoreCompileInputs.cache
+C:\Git\Csharp_HWs\hw10\Task2_2\Task2_2\obj\Debug\net10.0\Task2_2.sourcelink.json
+C:\Git\Csharp_HWs\hw10\Task2_2\Task2_2\obj\Debug\net10.0\Task2_2.dll
+C:\Git\Csharp_HWs\hw10\Task2_2\Task2_2\obj\Debug\net10.0\refint\Task2_2.dll
+C:\Git\Csharp_HWs\hw10\Task2_2\Task2_2\obj\Debug\net10.0\Task2_2.pdb
+C:\Git\Csharp_HWs\hw10\Task2_2\Task2_2\obj\Debug\net10.0\Task2_2.genruntimeconfig.cache
+C:\Git\Csharp_HWs\hw10\Task2_2\Task2_2\obj\Debug\net10.0\ref\Task2_2.dll
+C:\Git\Csharp_HWs\hw10\Task2_2\Task2_2\obj\Debug\net10.0\Task2_2.csproj.Up2Date
